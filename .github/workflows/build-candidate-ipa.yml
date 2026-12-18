@@ -2,7 +2,9 @@ name: Build Candidate IPA
 
 on:
   push:
-    branches: [build93-ios-detached-fault-typed-cache-20261111]
+    branches:
+      - build93-ios-detached-fault-typed-cache-20261111
+      - codex/remoteai-cli-new-session-candidate-20261217
   workflow_dispatch:
     inputs:
       gate:
